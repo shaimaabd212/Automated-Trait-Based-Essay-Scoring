@@ -27,15 +27,16 @@ Agreement with the teachers' scores, measured with QWK (1 = same as the teachers
 
 | Trait | Fast module | Dual process (fast + slow) |
 |---|---|---|
-| Overall | 0.786 | 0.786 |
-| Content | 0.730 | 0.728 |
-| Organization | 0.708 | 0.708 |
-| Word choice | 0.647 | 0.647 |
-| Sentence fluency | 0.669 | 0.669 |
-| Conventions | 0.667 | 0.667 |
-| **Average** | **0.701** | **0.701** |
+| Overall | 0.847 | 0.847 |
+| Content | 0.739 | 0.738 |
+| Organization | 0.703 | 0.703 |
+| Word choice | 0.701 | 0.701 |
+| Sentence fluency | 0.704 | 0.704 |
+| Conventions | 0.699 | 0.699 |
+| **Average** | **0.732** | **0.732** |
 
 For comparison, the paper reports 0.758 (fast) and 0.761 (dual process) for the overall score.
+The slow module was needed for only 2 of the 357 test essays, so the two columns are almost the same.
 
 ## 2. File structure
 
