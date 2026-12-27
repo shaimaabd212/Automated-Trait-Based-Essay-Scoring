@@ -30,6 +30,12 @@ if st.button("Score essay", type="primary"):
 
         lo, hi = scorer.RANGES["overall"]
         st.metric("Overall score", f"{result['overall']['score']} / {hi}")
+        st.caption(f"Confidence: {result['overall']['confidence']:.0%} ({result['overall']['module']} module)")
+
+        # In the teachers' data, overall is about 1.3 x (trait average) + 3.7, and never more than 3.4 away from it
+        trait_avg = sum(r["score"] for t, r in result.items() if t != "overall") / 5
+        if abs(result["overall"]["score"] - (1.3 * trait_avg + 3.7)) > 3.5:
+            st.warning("The overall score does not match the trait scores. Do not trust this result.")
 
         rows = []
         for trait, r in result.items():

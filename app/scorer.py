@@ -65,7 +65,7 @@ def fast_score(x):
     for t, head in heads.items():
         probs = head.predict_proba(xs)
         k = probs.shape[1]
-        scores[t] = head.classes_[probs.argmax(1)]
+        scores[t] = np.rint(probs @ head.classes_).astype(int)  # weighted average of the possible scores
         conf[t] = (probs.max(1) - 1 / k) / (1 - 1 / k)
     return pd.DataFrame(scores), pd.DataFrame(conf)
 
